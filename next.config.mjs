@@ -1,8 +1,5 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Silence the lockfile workspace root warning
-  outputFileTracingRoot: "C:/Users/jenif/OneDrive/Desktop/Mine/Design_Agency",
-
   // Allow SVG files to be served via next/image
   images: {
     dangerouslyAllowSVG: true,
@@ -18,4 +15,3 @@ const nextConfig = {
 };
 
 export default nextConfig;
-
