@@ -1,0 +1,13 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#000000"/>
+  <line x1="100" y1="300" x2="100" y2="150" stroke="#FFE600" stroke-width="20"/>
+  <line x1="180" y1="300" x2="180" y2="100" stroke="#FFE600" stroke-width="20"/>
+  <line x1="260" y1="300" x2="260" y2="450" stroke="#FFE600" stroke-width="20"/>
+  <line x1="340" y1="300" x2="340" y2="50" stroke="#FFE600" stroke-width="20"/>
+  <line x1="420" y1="300" x2="420" y2="500" stroke="#FFFFFF" stroke-width="20"/>
+  <line x1="500" y1="300" x2="500" y2="200" stroke="#FFFFFF" stroke-width="20"/>
+  <line x1="580" y1="300" x2="580" y2="400" stroke="#FFFFFF" stroke-width="20"/>
+  <line x1="660" y1="300" x2="660" y2="150" stroke="#FFFFFF" stroke-width="20"/>
+  <rect x="200" y="240" width="400" height="120" fill="#FFE600" stroke="#000000" stroke-width="6"/>
+  <text x="400" y="315" text-anchor="middle" fill="#000000" font-family="monospace" font-size="44" font-weight="900">PURE AUDIO</text>
+</svg>

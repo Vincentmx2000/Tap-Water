@@ -1,0 +1,6 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#FFFFFF"/>
+  <polygon points="400,60 700,500 100,500" fill="#000000"/>
+  <polygon points="400,160 620,470 180,470" fill="#FFE600"/>
+  <text x="400" y="420" text-anchor="middle" fill="#000000" font-family="monospace" font-size="44" font-weight="900">RESERVOIR</text>
+</svg>

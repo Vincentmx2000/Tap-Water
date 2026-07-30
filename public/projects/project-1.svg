@@ -1,0 +1,7 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#000000"/>
+  <rect x="20" y="20" width="760" height="560" stroke="#FFE600" stroke-width="8"/>
+  <circle cx="400" cy="280" r="140" fill="#FFE600"/>
+  <rect x="260" y="260" width="280" height="40" fill="#000000"/>
+  <text x="400" y="500" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="44" font-weight="900">HYDRO ENGINE</text>
+</svg>
