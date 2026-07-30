@@ -3,7 +3,6 @@
 A brutalist-themed homepage for a fictional design agency, built as part of the Next.js Developer Internship task-based evaluation.
 
 **Live Site:** https://tap-water-two.vercel.app/
-**Repository:** https://github.com/Vincentmx2000/Tap-Water
 
 ---
 
