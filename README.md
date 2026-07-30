@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Tap Water — Design Agency Homepage
+
+A brutalist-themed homepage for a fictional design agency, built as part of the Next.js Developer Internship task-based evaluation.
+
+**Live Site:** https://tap-water-two.vercel.app/
+**Repository:** https://github.com/Vincentmx2000/Tap-Water
+
+---
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router)
+- **Styling:** Tailwind CSS
+- **Icons:** lucide-react
+- **Image Optimization:** next/image
+- **Deployment:** Vercel
+
+---
 
 ## Getting Started
 
-First, run the development server:
+Clone the repository:
+
+```bash
+git clone https://github.com/Vincentmx2000/Tap-Water.git
+cd Tap-Water
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the project.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
 
-## Learn More
+```
+app/
+  layout.js       # Root layout, metadata, fonts
+  page.js         # Homepage — composes all sections
+  globals.css     # Tailwind base styles and brutalist utility classes
 
-To learn more about Next.js, take a look at the following resources:
+components/
+  Hero.jsx        # Agency name, tagline, CTA buttons, marquee background
+  Services.jsx    # 4 service cards (UI/UX, Web Dev, Branding, Digital Marketing)
+  About.jsx       # Agency story and stats
+  Portfolio.jsx   # Project grid with hover overlays
+  Contact.jsx     # Contact form with client-side validation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+public/
+  projects/       # Portfolio thumbnail images
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Fully responsive layout (mobile, tablet, desktop)
+- Brutalist design system — hard shadows, thick borders, high-contrast palette (black, white, yellow)
+- Scroll and hover animations across all sections
+- Scrolling marquee strip in the hero section
+- Client-side form validation with a success state on the contact form
+- SEO metadata configured via the App Router `metadata` API
+- Image optimization using `next/image`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Assumptions & Notes
+
+- This is a fictional agency built solely for the purpose of this assignment; all client names and project case studies in the Portfolio section are placeholder content.
+- The contact form is client-side only — it validates input and displays a success message, but does not send data to a backend or email service, since no backend was specified in the task requirements.
+- Portfolio thumbnails are custom-built SVG placeholders rather than real client images, in line with "no heavy pre-built templates."
+- Dark mode toggle was not implemented, as the color system (black/white/yellow) was designed to work as a single deliberate theme rather than a light/dark pair.
+
+---
+
+## Design Decisions
+
+The brutalist direction was chosen deliberately over a softer/corporate look to make a stronger first impression within the evaluation criteria for UI quality and creativity — using a restrained 3-color palette (black, white, yellow), bold uppercase typography, and hard offset shadows instead of soft ones.
